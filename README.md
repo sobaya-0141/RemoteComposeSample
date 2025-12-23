@@ -11,4 +11,4 @@ https://developer.android.com/jetpack/androidx/releases/compose-remote?utm_sourc
 https://android.googlesource.com/platform/frameworks/support/+/97dcee381c2339c71e64031ab1999a9eb6a57977/compose/remote/
 
 ### 記事
-https://zenn.dev/articles/103c7fde61eec6
+[https://zenn.dev/articles/103c7fde61eec6](https://zenn.dev/yumemi_inc/articles/103c7fde61eec6)
